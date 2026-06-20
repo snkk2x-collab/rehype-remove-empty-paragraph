@@ -6,7 +6,7 @@
   "author": "hankei6km <hankei6km@gmail.com> (https://github.com/hankei6km)",
   "repository": {
     "type": "git",
-    "url": "git@github.com:hankei6km/rehype-remove-empty-paragraph.git"
+    "url": "git+https://github.com/hankei6km/rehype-remove-empty-paragraph.git"
   },
   "bugs": {
     "url": "https://github.com/hankei6km/rehype-remove-empty-paragraph/issues"
